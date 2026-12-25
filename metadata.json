@@ -1,0 +1,6 @@
+{
+  "name": "The Other Side",
+  "description": "A dual-dimension 2D puzzle platformer where you coordinate your real-world traveler and shadow twin across sunlit ruins and obsidian voids.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
