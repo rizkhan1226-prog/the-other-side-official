@@ -4,7 +4,7 @@ A dual-dimension 2D puzzle-platformer for Android where Real and Shadow twins co
 
 ## Links
 - **GitHub Repository:** https://github.com/rizkhan1226-prog/the-other-side-official
-- **Direct APK Download:** https://github.com/rizkhan1226-prog/the-other-side-official/releases/latest/download/app-debug.apk
+- **Direct APK Download:** https://github.com/rizkhan1226-prog/the-other-side-apk/releases/latest/download/app-debug.apk.
 - **Releases:** https://github.com/rizkhan1226-prog/the-other-side-official/releases
 
 ## Languages & Tech Stack
